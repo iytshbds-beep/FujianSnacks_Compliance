@@ -135,7 +135,8 @@ TEMPERATURE_MONITORING_POINTS = [
 # ============================================================================
 
 DEFAULT_SUPERVISORS = [
-    {"id": 1, "name": "Manager Ali", "role": "General Manager", "pin": "1234"},
-    {"id": 2, "name": "Chef Wang", "role": "Head Chef", "pin": "5678"},
-    {"id": 3, "name": "Supervisor Li", "role": "Floor Supervisor", "pin": "9012"},
+    {"id": 1, "name": "Lin Teng", "pin": "1234"},
+    {"id": 2, "name": "Gigi", "pin": "5678"},
+    {"id": 3, "name": "Yingyang", "pin": "9012"},
+    {"id": 4, "name": "Vivek", "pin": "9012"},
 ]
